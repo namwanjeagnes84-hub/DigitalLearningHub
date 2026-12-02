@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Virtual Library | District Digital Learning &amp; Teacher Resource Hub</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="index.html"><span class="logo">DH</span><span><strong>District Digital Learning</strong><small>&amp; Teacher Resource Hub</small></span></a>
+    <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">&#9776;</button>
+    <nav aria-label="Main navigation"><ul class="nav"><li><a href="index.html">Home</a></li><li><a href="virtual-library.html" class="active" aria-current="page">Virtual Library</a></li><li><a href="teacher-corner.html">Teacher Corner</a></li><li><a href="student-corner.html">Student Corner</a></li><li><a href="contacts.html">Contacts</a></li></ul></nav>
+  </div>
+</header>
+
+<section class="page-title"><div class="wrap"><h1>Virtual Library</h1><p>Downloadable PDF resources uploaded by teachers: textbooks, revision notes, syllabi and past examination papers.</p></div></section>
+<section class="wrap section">
+  <div class="toolbar">
+    <label for="search">Search resources</label>
+    <input id="search" type="search" placeholder="Type a title, subject or level...">
+    <label for="subject">Subject</label>
+    <select id="subject"><option value="">All subjects</option><option>Chemistry</option><option>Computer Studies</option><option>Mathematics</option><option>Biology</option><option>History</option><option>English</option></select>
+  </div>
+  <div class="table-wrap">
+  <table id="libTable">
+    <caption>Downloadable learning resources</caption>
+    <thead><tr><th scope="col">No.</th><th scope="col">Resource Title</th><th scope="col">Subject</th><th scope="col">Level</th><th scope="col">Type</th><th scope="col">Download</th></tr></thead>
+    <tbody><tr data-cat="Chemistry"><td>1</td><td><strong>Senior Two Chemistry Revision Notes</strong></td><td>Chemistry</td><td>Senior 2</td><td>Revision Notes</td><td><a class="btn btn-sm" href="downloads/Senior_Two_Chemistry_Revision_Notes.pdf" download>Download PDF</a></td></tr><tr data-cat="Computer Studies"><td>2</td><td><strong>O-Level Computer Studies Syllabus</strong></td><td>Computer Studies</td><td>O-Level</td><td>Syllabus</td><td><a class="btn btn-sm" href="downloads/OLevel_Computer_Studies_Syllabus.pdf" download>Download PDF</a></td></tr><tr data-cat="Mathematics"><td>3</td><td><strong>Senior One Mathematics Textbook (OER)</strong></td><td>Mathematics</td><td>Senior 1</td><td>Textbook</td><td><a class="btn btn-sm" href="downloads/Senior_One_Mathematics_OER.pdf" download>Download PDF</a></td></tr><tr data-cat="Biology"><td>4</td><td><strong>O-Level Biology Past Paper (Paper 1)</strong></td><td>Biology</td><td>O-Level</td><td>Past Paper</td><td><a class="btn btn-sm" href="downloads/OLevel_Biology_Past_Paper.pdf" download>Download PDF</a></td></tr><tr data-cat="History"><td>5</td><td><strong>Senior Three History Study Guide</strong></td><td>History</td><td>Senior 3</td><td>Study Guide</td><td><a class="btn btn-sm" href="downloads/Senior_Three_History_Guide.pdf" download>Download PDF</a></td></tr><tr data-cat="English"><td>6</td><td><strong>English Language Revision Notes</strong></td><td>English</td><td>O-Level</td><td>Revision Notes</td><td><a class="btn btn-sm" href="downloads/English_Revision_Notes.pdf" download>Download PDF</a></td></tr></tbody>
+  </table>
+  </div>
+  <p id="noResults" class="muted" hidden>No resources match your search.</p>
+  <div class="callout"><h3>ICT Laboratory Rules &amp; Safety Chart</h3><p>A student-friendly chart of 10 clear rules to protect equipment and student health. Download it, print it, and pin it on the wall of your school computer laboratory.</p><a class="btn" href="downloads/ICT_Laboratory_Rules_and_Safety_Chart.pdf" download>Download the Chart (PDF)</a> <a class="btn btn-ghost-dark" href="ict-lab-rules.html" target="_blank" rel="noopener">View &amp; Print</a></div>
+</section>
+<footer class="site-footer">
+  <div class="wrap">
+    <p><strong>District Digital Learning &amp; Teacher Resource Hub</strong> &middot; A prototype portal for secondary schools, developed under the Ministry of Education ICT initiative.</p>
+    <p>&copy; 2026 Office of the Regional Educational Technology Officer. FND 1101 Communication and Technology Skills project.</p>
+  </div>
+</footer>
+<script src="js/main.js"></script>
+
+</body>
+</html>

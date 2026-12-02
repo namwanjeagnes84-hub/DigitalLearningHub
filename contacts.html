@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contacts | District Digital Learning &amp; Teacher Resource Hub</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="index.html"><span class="logo">DH</span><span><strong>District Digital Learning</strong><small>&amp; Teacher Resource Hub</small></span></a>
+    <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">&#9776;</button>
+    <nav aria-label="Main navigation"><ul class="nav"><li><a href="index.html">Home</a></li><li><a href="virtual-library.html">Virtual Library</a></li><li><a href="teacher-corner.html">Teacher Corner</a></li><li><a href="student-corner.html">Student Corner</a></li><li><a href="contacts.html" class="active" aria-current="page">Contacts</a></li></ul></nav>
+  </div>
+</header>
+
+<section class="page-title"><div class="wrap"><h1>Contacts &amp; Community Noticeboard</h1><p>Reach the District Educational Technology Office, school heads and educational officers.</p></div></section>
+<section class="wrap section two-col">
+  <div>
+    <h2>Send us a message</h2>
+    <form id="contactForm" novalidate>
+      <div class="field"><label for="fullName">Visitor&rsquo;s Full Name</label><input id="fullName" name="fullName" type="text" required autocomplete="name"><span class="err" data-for="fullName"></span></div>
+      <div class="field"><label for="role">Role</label>
+        <select id="role" name="role" required><option value="">Select role...</option><option>Student</option><option>Parent</option><option>Teacher</option><option>Other</option></select><span class="err" data-for="role"></span></div>
+      <div class="field"><label for="topic">Subject Area / Inquiry Topic</label><input id="topic" name="topic" type="text" required placeholder="e.g. Chemistry notes, exam timetable"><span class="err" data-for="topic"></span></div>
+      <div class="field"><label for="message">Message</label><textarea id="message" name="message" rows="5" required></textarea><span class="err" data-for="message"></span></div>
+      <button class="btn" type="submit">Submit</button>
+      <p id="formStatus" class="result" role="status"></p>
+    </form>
+  </div>
+  <aside>
+    <h2>Contact Directory</h2>
+    <div class="table-wrap"><table>
+      <thead><tr><th>Office</th><th>Contact</th></tr></thead>
+      <tbody>
+        <tr><td>Regional Educational Technology Officer</td><td>ict.officer@district-education.example<br>+256 700731877</td></tr>
+        <tr><td>District Education Officer</td><td>deo@district-education.example<br>+256 750242402</td></tr>
+        <tr><td>Inspector of Schools</td><td>inspector@district-education.example</td></tr>
+        <tr><td>School Heads Directory</td><td>Available from the District Office</td></tr>
+      </tbody></table></div>
+    <p class="muted">Replace these sample details with the real district contacts before launch.</p>
+    <div class="callout small"><h3>Noticeboard</h3><ul><li>District examination timetables are posted here.</li><li>School heads&rsquo; meeting announcements.</li></ul></div>
+  </aside>
+</section>
+<footer class="site-footer">
+  <div class="wrap">
+    <p><strong>District Digital Learning &amp; Teacher Resource Hub</strong> &middot; A prototype portal for secondary schools, developed under the Ministry of Education ICT initiative.</p>
+    <p>&copy; 2026 Office of the Regional Educational Technology Officer. FND 1101 Communication and Technology Skills project.</p>
+  </div>
+</footer>
+<script src="js/main.js"></script>
+
+</body>
+</html>

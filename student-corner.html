@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Student Corner | District Digital Learning &amp; Teacher Resource Hub</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="index.html"><span class="logo">DH</span><span><strong>District Digital Learning</strong><small>&amp; Teacher Resource Hub</small></span></a>
+    <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">&#9776;</button>
+    <nav aria-label="Main navigation"><ul class="nav"><li><a href="index.html">Home</a></li><li><a href="virtual-library.html">Virtual Library</a></li><li><a href="teacher-corner.html">Teacher Corner</a></li><li><a href="student-corner.html" class="active" aria-current="page">Student Corner</a></li><li><a href="contacts.html">Contacts</a></li></ul></nav>
+  </div>
+</header>
+
+<section class="page-title"><div class="wrap"><h1>Interactive Student Corner</h1><p>Learn, practise and plan your future: videos, quizzes, subject forums and career guidance.</p></div></section>
+<section class="wrap section">
+  <h2>Educational Video: Introduction to Computer Hardware (O-Level topic)</h2>
+  <div class="video-box">
+    <video controls preload="metadata" poster="images/video-poster.jpg">
+      <source src="videos/Introduction_to_Computer_Hardware.mp4" type="video/mp4">
+      Your browser does not support the video tag.
+    </video>
+  </div>
+  <p class="muted">Tip: to embed an online video instead (for example from YouTube), replace the &lt;video&gt; block above with the video&rsquo;s embed &lt;iframe&gt; code.</p>
+
+  <h2>Quick Quiz: Computer Hardware</h2>
+  <form id="quiz" class="quiz">
+    <fieldset><legend>1. Which part is called the &ldquo;brain&rdquo; of the computer?</legend>
+      <label><input type="radio" name="q1" value="a"> Monitor</label><label><input type="radio" name="q1" value="b"> CPU</label><label><input type="radio" name="q1" value="c"> Keyboard</label></fieldset>
+    <fieldset><legend>2. Which of these is an output device?</legend>
+      <label><input type="radio" name="q2" value="a"> Printer</label><label><input type="radio" name="q2" value="b"> Mouse</label><label><input type="radio" name="q2" value="c"> Scanner</label></fieldset>
+    <fieldset><legend>3. Which device permanently stores your files?</legend>
+      <label><input type="radio" name="q3" value="a"> RAM</label><label><input type="radio" name="q3" value="b"> Hard disk drive</label><label><input type="radio" name="q3" value="c"> Speaker</label></fieldset>
+    <button class="btn" type="submit">Check my answers</button>
+    <p id="quizResult" class="result" role="status"></p>
+  </form>
+
+  <div class="grid2">
+    <article class="card"><h3>Subject Forums</h3><p>Discussion spaces where learners ask questions and help each other: Mathematics, Sciences, Languages, Humanities and ICT. Forums are moderated by subject teachers.</p></article>
+    <article class="card"><h3>Career Guidance</h3><p>Information on subject combinations, university and technical courses, scholarships and careers such as teaching, medicine, engineering, ICT and agriculture.</p></article>
+  </div>
+</section>
+<footer class="site-footer">
+  <div class="wrap">
+    <p><strong>District Digital Learning &amp; Teacher Resource Hub</strong> &middot; A prototype portal for secondary schools, developed under the Ministry of Education ICT initiative.</p>
+    <p>&copy; 2026 Office of the Regional Educational Technology Officer. FND 1101 Communication and Technology Skills project.</p>
+  </div>
+</footer>
+<script src="js/main.js"></script>
+
+</body>
+</html>
